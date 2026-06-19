@@ -1,0 +1,23 @@
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>演習：true の時だけクラス追加</title>
+    <style>
+        .active {
+            color: red;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+    
+    <div id="app">
+        <p :class="{ active: isActive }">
+            テキスト
+        </p>
+    </div>
+
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
